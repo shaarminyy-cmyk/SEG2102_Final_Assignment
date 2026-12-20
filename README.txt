@@ -20,7 +20,6 @@ This project investigates SQL and NoSQL injection attacks and evaluates the effe
  3.2 MongoDB
   - Python 3.8+
   - Required Python packages: pip install flask pymongo
-  - Access to the MongoDB Atlas cluster containing the security_experiment database and users collection (100 user records: user1–user100).
 
 4. MySQL Setup
  1. Install MySQL Server
