@@ -1,6 +1,9 @@
 SQL and NoSQL Injection Project
 
 IMPOTANT: 
+
+Dummy Dataset is provided in a CSV file.
+
 MongoDB files: 
 
 - Source Codes: 
