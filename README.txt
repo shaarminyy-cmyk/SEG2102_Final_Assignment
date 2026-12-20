@@ -132,7 +132,7 @@ MySQL/Evidence/Query_Manipulation/.DS_Store
 MySQL/Evidence/UNION_Injection/.DS_Store
 MySQL/Source_Code/.DS_Store 
 
-NOTE: OneDrive Link to access Screenshot of results: https://imailsunwayedu-my.sharepoint.com/:f:/r/personal/24085888_imail_sunway_edu_my/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F24085888%5Fimail%5Fsunway%5Fedu%5Fmy%2FDocuments%2FDatabase%20FA%20%28Results%29%2FEvidences&share=cgpTy2PDSYFKQr3aITZh%2DrWaEgUD%2DWjmQxQOqTmVv39h8kEmqQ
+NOTE: Results of each Database's Results are under the folder named Evidences.
 
 1. Project Overview
 This project investigates SQL and NoSQL injection attacks and evaluates the effectiveness of different prevention techniques using MySQL and MongoDB. The experiments were conducted to compare vulnerable and protected database configurations to test their security, performance and data integrity.
