@@ -1,6 +1,11 @@
 SQL and NoSQL Injection Project
 
 IMPOTANT: 
+Folder Descriptions
+- Dataset/ – Contains the Python code used to generate the synthetic dataset as well as the generated user.csv file.
+- Evidences/ – Contains test result screenshots for both MySQL and MongoDB experiments (data integrity, injection tests, login/query manipulation, and performance testing).
+- MongoDB_Source_Code/ – Contains the source code required to set up the Flask application and run the NoSQL (MongoDB) tests.
+- MySQL_Source_Code/ – Contains the source code required to set up the application and perform the SQL (MySQL) tests.
 
 
 1. Project Overview
