@@ -1,5 +1,137 @@
 SQL and NoSQL Injection Project
 
+IMPOTANT: 
+MongoDB files: 
+
+- Source Codes: 
+app_nosql.py
+update_user1_mongo.py
+
+- Screenshot of Evidences:
+MongoDB/Data Integrity/
+DI_MongoDB_After_User1Update.png
+DI_MongoDB_Before_After.png
+DI01_MongoDB_TotalCount.png
+DI02_MongoDB_DuplicateCheck.png
+DI03_MongoDB_RecordCheck.png
+
+MongoDB/Empty Input/
+Baseline2_EmptyInput_1.png
+Baseline2_EmptyInput_2.png
+Baseline2_EmptyInput_3.png
+Baseline2_EmptyInput_4.png
+Baseline2_EmptyInput_5.png
+
+MongoDB/Injection test cases/Test 1_Operator Bypass $ne/
+Test1_V1_Vulnerable_OperatorBypass_Success.png
+Test1_V2_Vulnerable_OperatorBypass_Success.png
+Test1_V3_Vulnerable_OperatorBypass_Success.png
+Test1_V4_Vulnerable_OperatorBypass_Success.png
+Test1_V5_Vulnerable_OperatorBypass_Success.png
+
+MongoDB/Injection test cases/Test 2_Regex Targeting $regex/
+Test2_V1_Vulnerable_Regex_Success.png
+Test2_V2_Vulnerable_Regex_Success.png
+Test2_V3_Vulnerable_Regex_Success.png
+Test2_V4_Vulnerable_Regex_Success.png
+Test2_V5_Vulnerable_Regex_Success.png
+
+MongoDB/Injection test cases/Test 3_Blocked Operator Injection/
+Test3_P1_Protected_Operator_Blocked.png
+Test3_P2_Protected_Operator_Blocked.png
+Test3_P3_Protected_Operator_Blocked.png
+Test3_P4_Protected_Operator_Blocked.png
+Test3_P5_Protected_Operator_Blocked.png
+
+MongoDB/Injection test cases/Test 4_Blocked Dollar-Prefix Character/
+Test4_P1_Protected_Operator_Blocked.png
+Test4_P2_Protected_Operator_Blocked.png
+Test4_P3_Protected_Operator_Blocked.png
+Test4_P4_Protected_Operator_Blocked.png
+Test4_P5_Protected_Operator_Blocked.png
+
+MongoDB/Invalid Input Types/
+Baseline4_InvalidTypes_1.png
+Baseline4_InvalidTypes_2.png
+Baseline4_InvalidTypes_3.png
+Baseline4_InvalidTypes_4.png
+Baseline4_InvalidTypes_5.png
+
+MongoDB/Invalid Login/
+Baseline1_InvalidLogin_1.png
+Baseline1_InvalidLogin_2.png
+Baseline1_InvalidLogin_3.png
+Baseline1_InvalidLogin_4.png
+Baseline1_InvalidLogin_5.png
+
+MongoDB/Special-Character Input/
+Baseline3_SpecialChar_1.png
+Baseline3_SpecialChar_2.png
+Baseline3_SpecialChar_3.png
+Baseline3_SpecialChar_4.png
+Baseline3_SpecialChar_5.png
+
+MongoDB/Valid Login/
+Baseline5_ValidLogin_1.png
+Baseline5_ValidLogin_2.png
+Baseline5_ValidLogin_3.png
+Baseline5_ValidLogin_4.png
+Baseline5_ValidLogin_5.png
+
+MySQL files:
+
+- Source Codes:
+app.py
+check_users.py
+create_test_account.py
+data_integrity_check.sql
+test_connection.py
+test_login_manipulation.py
+test_password_verification.py
+test_performance_flask.py
+test_query_manipulation.py
+update_user1_password.py
+
+- Screenshot of Evidences:
+MySQL/Evidence/Data_Integrity/
+01_Total_Records_Before_After.png
+02_User_Role_Distribution.png
+03_Account_Status_Distribution.png
+04_Duplicate_User_ID_Check.png
+
+MySQL/Evidence/Login_Manipulation/
+Login_Manipulation_Run1.png
+Login_Manipulation_Run2.png
+Login_Manipulation_Run3.png
+Login_Manipulation_Run4.png
+Login_Manipulation_Run5.png
+
+MySQL/Evidence/Performance_Testing/
+Perf_Vulnerable_and_Protected_20Runs.png
+MySQL/Evidence/Query_Manipulation/
+Query_Run1_Injection_Vulnerable.png
+Query_Run1-5_Injection_Protected.png
+Query_Run1-5_Normal_Protected.png
+Query_Run15_Normal_Vulnerable.png
+Query_Run2_Injection_Vulnerable.png
+Query_Run3_Injection_Vulnerable.png
+Query_Run4_Injection_Vulnerable.png
+Query_Run5_Injection_Vulnerable.png
+
+MySQL/Evidence/UNION_Injection/
+UNION_Run1-5_Protected.png
+UNION_Run1-5_Vulnerable.png
+
+Hidden macOS System Files (safe to ignore/delete before uploading)
+MySQL/.DS_Store
+MySQL/Evidence/.DS_Store
+MySQL/Evidence/Data_Integrity/.DS_Store
+MySQL/Evidence/Login_Manipulation/.DS_Store
+MySQL/Evidence/Performance_Testing/.DS_Store
+MySQL/Evidence/Query_Manipulation/.DS_Store
+MySQL/Evidence/UNION_Injection/.DS_Store
+MySQL/Source_Code/.DS_Store 
+
 1. Project Overview
 This project investigates SQL and NoSQL injection attacks and evaluates the effectiveness of different prevention techniques using MySQL and MongoDB. The experiments were conducted to compare vulnerable and protected database configurations to test their security, performance and data integrity.
 
